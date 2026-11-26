@@ -1,122 +1,750 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Noty Extension</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        h1 {
-            color: #2563eb;
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 10px;
-        }
-        h2 {
-            color: #1f2937;
-            margin-top: 25px;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        footer {
-            margin-top: 40px;
-            border-top: 1px solid #e5e7eb;
-            padding-top: 20px;
-            font-size: 0.9em;
-            color: #6b7280;
-        }
-        .container {
-            background-color: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            padding: 30px;
-        }
-        @media (prefers-color-scheme: dark) {
-            body {
-                background-color: #121212;
-                color: #e0e0e0;
-            }
-            .container {
-                background-color: #1e1e1e;
-            }
-            h1 {
-                color: #60a5fa;
-                border-bottom-color: #374151;
-            }
-            h2 {
-                color: #f3f4f6;
-            }
-            footer {
-                border-top-color: #374151;
-                color: #9ca3af;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noty · Private Side Panel Notes, Checklists &amp; Bookmarks for Chrome</title>
+  <meta name="description" content="A fast, offline Side Panel workspace for Chrome. Save pages in one click, check off tasks, organize with color folders, and ask your notes privately with on-device AI.">
+  <link rel="canonical" href="https://noty.odqin.space/">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/icon48.png">
+  <link rel="apple-touch-icon" href="assets/icon128.png">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noty.odqin.space/">
+  <meta property="og:title" content="Noty · Notes &amp; links beside your tabs">
+  <meta property="og:description" content="Fast, offline Chrome Side Panel workspace with interactive checklists, color folders, 6 languages, and 100% on-device AI.">
+  <meta property="og:image" content="https://noty.odqin.space/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Noty · Notes &amp; links beside your tabs">
+  <meta name="twitter:description" content="Fast, offline Chrome Side Panel workspace with interactive checklists, color folders, 6 languages, and 100% on-device AI.">
+  <meta name="twitter:image" content="https://noty.odqin.space/assets/og-image.png">
+
+  <script src="js/lang-preload.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Noty",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "softwareVersion": "3.0.0",
+    "url": "https://noty.odqin.space/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/noty/nfcdjfamfalgjknlgidnknmaagpcgphk",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Fast, offline Chrome Side Panel notes, interactive checklists, color folders, and local on-device AI."
+  }
+  </script>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy for Noty Extension</h1>
-        <p><strong>Effective Date: June 12, 2025</strong></p>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" data-site-link="index.html">
+        <img src="assets/icon.svg" alt="Noty logo" width="28" height="28">
+        <span>Noty</span>
+      </a>
 
-        <p>Thank you for choosing Noty Extension. This Privacy Policy explains how we collect, use, and protect your information when you use our browser extension.</p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="#features" data-i18n="nav_features">Features</a>
+        <a class="nav-link" href="#how-it-works" data-i18n="nav_how">How it works</a>
+        <a class="nav-link" href="#on-device-ai" data-i18n="nav_ai">On-Device AI</a>
+        <a class="nav-link" href="changelog.html" data-site-link="changelog.html" data-i18n="nav_changelog">Changelog</a>
+        <a class="nav-link" href="support.html" data-site-link="support.html" data-i18n="nav_support">Support</a>
+      </nav>
 
-        <h2>Information We Collect</h2>
-        <p>Noty Extension collects and stores:</p>
-        <ul>
-            <li>URLs and titles of websites you choose to save</li>
-            <li>Notes and content you manually create within the extension</li>
-            <li>Categories and tags you assign to saved items</li>
-            <li>User preferences such as dark/light mode settings</li>
-        </ul>
-        <p>All data is stored locally on your device using Chrome's storage API and, if you're signed into Chrome, may sync across your devices through Chrome Sync.</p>
+      <div class="nav-actions">
+        <div class="lang-wrap" data-lang-wrap>
+          <button type="button" class="lang-btn" data-lang-trigger aria-haspopup="menu" aria-expanded="false" aria-label="Change language">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18"/><path d="M12.5 3a17 17 0 0 1 0 18"/></svg>
+            <span data-lang-label>EN</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="lang-menu" role="menu" data-lang-menu>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="en"><span>English</span><span class="lang-code">EN</span></button>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="es"><span>Español</span><span class="lang-code">ES</span></button>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="id"><span>Bahasa Indonesia</span><span class="lang-code">ID</span></button>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="fr"><span>Français</span><span class="lang-code">FR</span></button>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="pt"><span>Português</span><span class="lang-code">PT</span></button>
+            <button type="button" class="lang-opt" role="menuitemradio" data-lang-opt="ar"><span>العربية</span><span class="lang-code">AR</span></button>
+          </div>
+        </div>
 
-        <h2>How We Use Your Information</h2>
-        <p>The information we collect is used solely to:</p>
-        <ul>
-            <li>Display your saved links and notes within the extension</li>
-            <li>Allow you to organize and categorize your saved content</li>
-            <li>Provide features like search, filtering, and favorites</li>
-            <li>Maintain your interface preferences</li>
-        </ul>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="https://chromewebstore.google.com/detail/noty/nfcdjfamfalgjknlgidnknmaagpcgphk" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M12 8.4h8.2"/><path d="M8.9 13.8 4.8 6.8"/><path d="M15.1 13.8 11 20.8"/></svg>
+          <span data-i18n="nav_add_chrome">Add to Chrome</span>
+        </a>
 
-        <h2>Data Storage and Security</h2>
-        <p>All your data is stored:</p>
-        <ul>
-            <li>Locally on your device using Chrome's secure storage API</li>
-            <li>In your Chrome account if sync is enabled (subject to Google's privacy practices)</li>
-        </ul>
-        <p>We do not:</p>
-        <ul>
-            <li>Transmit your data to our servers</li>
-            <li>Share your information with third parties</li>
-            <li>Use analytics or tracking tools</li>
-            <li>Collect personally identifiable information</li>
-        </ul>
-
-        <h2>Your Rights and Choices</h2>
-        <p>You can:</p>
-        <ul>
-            <li>Delete individual items or all data through the extension's interface</li>
-            <li>Disable Chrome Sync to prevent data synchronization across devices</li>
-            <li>Uninstall the extension to remove all locally stored data</li>
-        </ul>
-
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page.</p>
-
-        <h2>Contact Us</h2>
-        <p>If you have questions about this Privacy Policy, please contact us at: noty-extension-support@example.com</p>
-
-        <footer>
-            <p>&copy; 2025 Noty Extension. All rights reserved.</p>
-        </footer>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
+
+    <div class="mobile-drawer" data-mobile-drawer>
+      <div class="mobile-nav-list">
+        <a class="mobile-nav-link" href="#features" data-i18n="nav_features">Features</a>
+        <a class="mobile-nav-link" href="#how-it-works" data-i18n="nav_how">How it works</a>
+        <a class="mobile-nav-link" href="#on-device-ai" data-i18n="nav_ai">On-Device AI</a>
+        <a class="mobile-nav-link" href="changelog.html" data-site-link="changelog.html" data-i18n="nav_changelog">Changelog</a>
+        <a class="mobile-nav-link" href="support.html" data-site-link="support.html" data-i18n="nav_support">Support</a>
+        <a class="mobile-nav-link" href="privacy.html" data-site-link="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+      </div>
+      <a class="btn btn-primary" style="width:100%;" href="https://chromewebstore.google.com/detail/noty/nfcdjfamfalgjknlgidnknmaagpcgphk" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_primary">Add to Chrome · Free</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Centered Editorial Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">
+          <span data-i18n="hero_title_1">Notes &amp; links beside your tabs.</span>
+          <span class="muted-line" data-i18n="hero_title_2">Stay in flow. Stay private.</span>
+        </h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          A fast, offline Side Panel workspace for Chrome. Save pages in one click, check off tasks, organize with color folders, and ask your notes privately.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/noty/nfcdjfamfalgjknlgidnknmaagpcgphk" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M12 8.4h8.2"/><path d="M8.9 13.8 4.8 6.8"/><path d="M15.1 13.8 11 20.8"/></svg>
+            <span data-i18n="hero_cta_primary">Add to Chrome · Free</span>
+          </a>
+          <a class="btn btn-secondary btn-lg" href="changelog.html" data-site-link="changelog.html" data-i18n="hero_cta_secondary">What's new in v3.0</a>
+        </div>
+
+        <!-- Interactive Browser + Live Noty Side Panel Preview -->
+        <div class="hero-stage">
+          <!-- Floating Micro-Cards (desktop wide screens) -->
+          <div class="float-card fc-tl" aria-hidden="true">
+            <div class="fc-kicker" data-i18n="hero_clip_kicker">1-Click Clip</div>
+            <div class="fc-title" data-i18n="hero_clip_title">Saved selection as note</div>
+            <div class="fc-sub" data-i18n="hero_clip_sub">Source: developer.mozilla.org</div>
+          </div>
+
+          <div class="float-card fc-bl" aria-hidden="true">
+            <div class="fc-title" style="display:flex;justify-content:space-between;align-items:center;">
+              <span data-i18n="hero_progress_title">Launch Checklist</span>
+              <span style="color:var(--accent);font-weight:800;" data-float-pct>67%</span>
+            </div>
+            <div class="np-ptrack" style="margin:7px 0 4px;">
+              <div class="np-pfill" data-float-bar style="width:67%;"></div>
+            </div>
+            <div class="fc-sub" data-float-sub>2/3 completed</div>
+          </div>
+
+          <div class="float-card fc-tr" aria-hidden="true">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="dot-pill"><span class="dot dot-amber"></span><span data-i18n="folder_work">Work</span></span>
+              <span class="dot-pill"><span class="dot dot-emerald"></span><span data-i18n="folder_study">Study</span></span>
+            </div>
+            <div class="fc-sub" data-i18n="hero_folders_sub">Auto-sorted &amp; color-coded</div>
+          </div>
+
+          <div class="float-card fc-br" aria-hidden="true">
+            <div class="fc-kicker">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 3.5 12 8.2l4.7 1.5-4.7 1.5-1.5 4.7-1.5-4.7-4.7-1.5 4.7-1.5 1.5-4.7Z"/><path d="M18 13.5 18.9 16.1l2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z"/></svg>
+              <span data-i18n="hero_ai_kicker">Gemini Nano</span>
+            </div>
+            <div class="fc-title" data-i18n="hero_ai_title">100% On-Device AI</div>
+            <div class="fc-sub" data-i18n="hero_ai_sub">No API key · Zero cloud</div>
+          </div>
+
+          <!-- Simulated Chrome Window -->
+          <div class="browser-window">
+            <div class="browser-chrome">
+              <span class="win-dot"></span>
+              <span class="win-dot"></span>
+              <span class="win-dot"></span>
+              <div class="browser-url">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="11" x="4" y="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <span>developer.mozilla.org/en-US/docs/Web/CSS</span>
+              </div>
+            </div>
+
+            <div class="browser-split">
+              <!-- Simulated Active Webpage -->
+              <div class="browser-page">
+                <span class="bp-tag">DOCS</span>
+                <h2 class="bp-h" data-i18n="hero_article_h">CSS Layout &amp; Grid Reference</h2>
+                <p class="bp-p">
+                  <span data-i18n="hero_article_p1">Modern interfaces use </span>
+                  <mark class="bp-highlight" data-i18n="hero_article_hl">CSS container queries and logical properties</mark>
+                  <span data-i18n="hero_article_p2"> to stay crisp at any width.</span>
+                </p>
+                <div class="bp-skel" style="width:92%;"></div>
+                <div class="bp-skel" style="width:76%;"></div>
+                <div class="bp-skel" style="width:84%;"></div>
+                <div class="bp-skel" style="width:60%;"></div>
+
+                <div class="bp-clip-hint">
+                  <span data-i18n="hero_clip_hint">Highlight text &amp; clip with source link</span>
+                  <button type="button" class="bp-clip-btn" data-demo-clip data-i18n="hero_clip_btn">Save Quote</button>
+                </div>
+              </div>
+
+              <!-- Live Interactive Noty Side Panel -->
+              <div class="noty-panel" data-demo-panel>
+                <div class="np-home-view">
+                  <div class="np-top">
+                    <div class="np-brand">
+                      <img src="assets/icon.svg" alt="" width="20" height="20">
+                      <span>Noty</span>
+                    </div>
+                    <div class="np-acts">
+                      <button type="button" class="np-ask-btn" data-demo-ask-open>
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 3.5 12 8.2l4.7 1.5-4.7 1.5-1.5 4.7-1.5-4.7-4.7-1.5 4.7-1.5 1.5-4.7Z"/><path d="M18 13.5 18.9 16.1l2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z"/></svg>
+                        <span data-i18n="demo_ask">Ask</span>
+                      </button>
+                      <button type="button" class="np-icon-btn" data-demo-theme data-i18n-title="demo_theme_tip" aria-pressed="false" title="Toggle Light / Matte Dark">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Sliding Cobalt Segmented Filter -->
+                  <div class="np-seg" role="tablist" aria-label="Filter demo items">
+                    <div class="np-seg-thumb" data-demo-thumb></div>
+                    <button type="button" class="np-seg-btn active" role="tab" aria-selected="true" data-demo-filter="all" data-i18n="demo_all">All</button>
+                    <button type="button" class="np-seg-btn" role="tab" aria-selected="false" data-demo-filter="notes" data-i18n="demo_notes">Notes</button>
+                    <button type="button" class="np-seg-btn" role="tab" aria-selected="false" data-demo-filter="links" data-i18n="demo_links">Links</button>
+                  </div>
+
+                  <div class="np-search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                    <span data-i18n="demo_search">Search notes &amp; links...</span>
+                  </div>
+
+                  <div class="np-subrow">
+                    <div>
+                      <span data-demo-count>3 items</span>
+                      <span class="np-site-chip" data-i18n="demo_this_site">This site (1)</span>
+                    </div>
+                    <span class="dot-pill" data-i18n="demo_all_folders">All Folders</span>
+                  </div>
+
+                  <!-- Live Demo Feed -->
+                  <div class="np-feed">
+                    <!-- Interactive Checklist Card -->
+                    <div class="np-card acc-blue" data-demo-card="checklist" data-card-type="notes">
+                      <div class="np-lead">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m9 12 2 2 4-4"/></svg>
+                      </div>
+                      <div class="np-cbody">
+                        <div class="np-ctitle" data-i18n="demo_note1_title">Product Launch Checklist</div>
+                        <div class="np-prow">
+                          <div class="np-ptrack"><div class="np-pfill" data-demo-pfill style="width:67%;"></div></div>
+                          <span class="np-csub" data-demo-plabel>2/3 tasks</span>
+                        </div>
+                        <div class="np-mini-tasks">
+                          <button type="button" class="np-task-btn checked" data-demo-task aria-pressed="true">
+                            <span class="np-chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                            <span data-i18n="demo_task_1">Finalize Chrome store icons</span>
+                          </button>
+                          <button type="button" class="np-task-btn checked" data-demo-task aria-pressed="true">
+                            <span class="np-chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                            <span data-i18n="demo_task_2">Test Arabic RTL layout</span>
+                          </button>
+                          <button type="button" class="np-task-btn" data-demo-task aria-pressed="false">
+                            <span class="np-chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                            <span data-i18n="demo_task_3">Publish Noty v3.0.0</span>
+                          </button>
+                        </div>
+                      </div>
+                      <span class="dot-pill"><span class="dot dot-amber"></span><span data-i18n="folder_work">Work</span></span>
+                    </div>
+
+                    <!-- Saved Link Card -->
+                    <div class="np-card" data-demo-card="link" data-card-type="links">
+                      <div class="np-lead dark-glyph">M</div>
+                      <div class="np-cbody">
+                        <div class="np-ctitle" data-i18n="demo_link1_title">MDN JavaScript Guide</div>
+                        <div class="np-csub">developer.mozilla.org · 2h</div>
+                      </div>
+                      <span class="dot-pill"><span class="dot dot-violet"></span><span data-i18n="folder_docs">Docs</span></span>
+                    </div>
+
+                    <!-- Completed Note Card -->
+                    <div class="np-card" data-demo-card="done-note" data-card-type="notes">
+                      <div class="np-lead done">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+                      </div>
+                      <div class="np-cbody">
+                        <div class="np-ctitle" data-i18n="demo_note2_title">Design System Notes</div>
+                        <div class="np-prow">
+                          <div class="np-ptrack"><div class="np-pfill full" style="width:100%;"></div></div>
+                          <span class="np-csub">4/4</span>
+                        </div>
+                      </div>
+                      <span class="dot-pill"><span class="dot dot-emerald"></span><span data-i18n="folder_study">Study</span></span>
+                    </div>
+
+                    <!-- Dynamically revealed when user clicks Save Quote or Save Page -->
+                    <div class="np-card is-hidden" data-demo-card="clipped" data-card-type="notes">
+                      <div class="np-lead">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1Z"/></svg>
+                      </div>
+                      <div class="np-cbody">
+                        <div class="np-ctitle" data-i18n="demo_note3_title">Saved Quote · CSS Layout</div>
+                        <div class="np-csub">developer.mozilla.org · now</div>
+                      </div>
+                      <span class="dot-pill"><span class="dot dot-violet"></span><span data-i18n="folder_docs">Docs</span></span>
+                    </div>
+                  </div>
+
+                  <div class="np-dock">
+                    <button type="button" class="np-dock-pri" data-demo-save-page>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1Z"/></svg>
+                      <span data-i18n="demo_save_page">Save Page</span>
+                    </button>
+                    <button type="button" class="np-dock-sec" data-demo-ask-open>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+                      <span data-i18n="demo_new_note">New Note</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Mini Ask My Notes View inside Hero Preview -->
+                <div class="np-ask-view">
+                  <div class="np-ask-head">
+                    <button type="button" class="np-icon-btn" data-demo-ask-back aria-label="Back">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <span data-i18n="demo_ask_title">Ask My Notes</span>
+                  </div>
+
+                  <div class="np-ask-bubble-u" data-demo-ask-u>Open tasks?</div>
+
+                  <div class="np-ask-bubble-a">
+                    <div data-demo-ask-a>You have 1 open task left in your checklist: Publish Noty v3.0.0.</div>
+                    <div class="np-ask-source">
+                      <span class="dot-pill"><span class="dot dot-amber"></span><span data-demo-ask-src>Product Launch Checklist</span></span>
+                    </div>
+                  </div>
+
+                  <div class="np-ask-chips">
+                    <button type="button" class="np-ask-chip active" data-demo-ask-chip="tasks" data-i18n="demo_ask_q1">Open tasks?</button>
+                    <button type="button" class="np-ask-chip" data-demo-ask-chip="links" data-i18n="demo_ask_q2">Saved links?</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Showcase (FluentAI-inspired 3-card layout) -->
+    <section class="section" id="features" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-h">
+            <span data-i18n="bento_h1">Everything you need, </span><span class="muted" data-i18n="bento_h2">right where you browse.</span>
+          </h2>
+          <p class="section-p" data-i18n="bento_p">
+            No extra tabs, no account walls. Capture links, notes, and tasks without breaking focus.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card tall">
+            <div>
+              <div class="bento-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1Z"/></svg>
+              </div>
+              <h3 data-i18n="bento_1_h">1-Click Page Capture &amp; Site Filter</h3>
+              <p data-i18n="bento_1_p">
+                Bookmark any tab instantly, pull real website favicons automatically, and filter saved notes for the site you are viewing right now.
+              </p>
+            </div>
+
+            <div class="bento-ui">
+              <div class="bento-url-bar">
+                <span>github.com/odqin/Noty</span>
+                <span class="saved-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+                  <span data-i18n="bento_1_saved">Saved</span>
+                </span>
+              </div>
+
+              <div class="np-card">
+                <div class="np-lead dark-glyph">G</div>
+                <div class="np-cbody">
+                  <div class="np-ctitle">Noty Extension Repository</div>
+                  <div class="np-csub">github.com · now</div>
+                </div>
+                <span class="dot-pill"><span class="dot dot-emerald"></span><span data-i18n="folder_tools">Tools</span></span>
+              </div>
+
+              <div class="np-card">
+                <div class="np-lead dark-glyph">R</div>
+                <div class="np-cbody">
+                  <div class="np-ctitle">Render Production Dashboard</div>
+                  <div class="np-csub">dashboard.render.com · 4m</div>
+                </div>
+                <span class="dot-pill"><span class="dot dot-emerald"></span><span data-i18n="folder_tools">Tools</span></span>
+              </div>
+
+              <div class="bento-quote-row">
+                <span data-i18n="bento_1_quote">Right-click quote -&gt; Save Selection as Note</span>
+                <span style="color:var(--accent);font-weight:700;" data-i18n="bento_1_source">Source</span>
+              </div>
+
+              <div class="bento-site-row">
+                <span class="bento-site-pill" data-i18n="bento_1_site_pill">This site (3)</span>
+                <span style="font-size:12px;color:var(--muted);" data-i18n="bento_1_site_hint">Instant context for active tab</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-ico ink">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3 data-i18n="bento_2_h">Visual Notes &amp; Checklists</h3>
+              <p data-i18n="bento_2_p">
+                Type - [ ] for live tasks, add color accents, and track progress right from the home feed.
+              </p>
+            </div>
+
+            <div class="bento-ui">
+              <button type="button" class="bento-check-item checked" data-bento-task aria-pressed="true">
+                <span class="bento-chk-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="bento_2_task1">Review research links</span>
+              </button>
+              <button type="button" class="bento-check-item" data-bento-task aria-pressed="false">
+                <span class="bento-chk-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="bento_2_task2">Ship final presentation</span>
+              </button>
+              <button type="button" class="bento-check-item" data-bento-task aria-pressed="false">
+                <span class="bento-chk-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="bento_2_task3">Export Markdown backup</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-ico emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>
+              </div>
+              <h3 data-i18n="bento_3_h">Color Folders &amp; #Tags</h3>
+              <p data-i18n="bento_3_p">
+                Auto-sort links into Reading, Videos, Tools, and Reference, or build custom folders in seconds.
+              </p>
+            </div>
+
+            <div class="bento-ui">
+              <div class="tag-cloud">
+                <span class="dot-pill"><span class="dot dot-amber"></span><span data-i18n="folder_work">Work</span></span>
+                <span class="dot-pill"><span class="dot dot-violet"></span><span data-i18n="folder_docs">Docs</span></span>
+                <span class="dot-pill"><span class="dot dot-emerald"></span><span data-i18n="folder_study">Study</span></span>
+                <span class="dot-pill"><span class="dot dot-blue"></span><span data-i18n="folder_tools">Tools</span></span>
+                <span class="hash-pill" dir="auto">#launch</span>
+                <span class="hash-pill" dir="auto">#ideas</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Staggered 01 / 02 / 03 How It Works (Carely-inspired) -->
+    <section class="section" id="how-it-works" data-how-root data-reveal>
+      <div class="container">
+        <div class="how-head">
+          <div>
+            <h2 class="section-h" data-i18n="how_h">How it works</h2>
+            <p class="section-p" data-i18n="how_p">Zero setup. Works the second you click install.</p>
+          </div>
+
+          <div class="mode-switch" role="tablist" aria-label="Workspace mode">
+            <div class="mode-thumb" data-how-thumb></div>
+            <button type="button" class="mode-btn active" role="tab" aria-selected="true" data-how-mode="sp" data-i18n="how_tab_sp">Side Panel</button>
+            <button type="button" class="mode-btn" role="tab" aria-selected="false" data-how-mode="pop" data-i18n="how_tab_pop">Classic Popup</button>
+          </div>
+        </div>
+
+        <div class="stagger-list">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div>
+              <h3 data-how-h="1" data-i18n="how_sp_1_h">Open beside any webpage</h3>
+              <p data-how-p="1" data-i18n="how_sp_1_p">
+                Click the Noty icon to dock cleanly in Chrome's Side Panel and keep your notes visible as you switch tabs.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card s2">
+            <div class="step-num cobalt">02</div>
+            <div>
+              <h3 data-how-h="2" data-i18n="how_sp_2_h">Save tabs, clip quotes &amp; check off tasks</h3>
+              <p data-how-p="2" data-i18n="how_sp_2_p">
+                Bookmark the active page in one click, right-click highlighted text to save it with its source link, or jot a checklist.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card s3">
+            <div class="step-num">03</div>
+            <div>
+              <h3 data-how-h="3" data-i18n="how_sp_3_h">Search or ask your notes privately</h3>
+              <p data-how-p="3" data-i18n="how_sp_3_p">
+                Filter by folder, #tag, or current website, or open Ask My Notes to query your saved workspace offline.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="shortcut-strip">
+          <span class="shortcut-label" data-i18n="shortcuts_label">Fast keyboard shortcuts built in</span>
+          <div class="shortcut-items">
+            <span class="shortcut-item"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> <span data-i18n="shortcut_open">Open Noty</span></span>
+            <span class="shortcut-item"><kbd>Alt</kbd>+<kbd>S</kbd> <span data-i18n="shortcut_save">Save tab</span></span>
+            <span class="shortcut-item"><kbd>Alt</kbd>+<kbd>N</kbd> <span data-i18n="shortcut_note">New note</span></span>
+            <span class="shortcut-item"><kbd>/</kbd> <span data-i18n="shortcut_search">Search</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Matte Charcoal On-Device AI Spotlight -->
+    <section class="section" id="on-device-ai" data-reveal>
+      <div class="container">
+        <div class="ai-banner">
+          <div>
+            <div class="editorial-kicker">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 3.5 12 8.2l4.7 1.5-4.7 1.5-1.5 4.7-1.5-4.7-4.7-1.5 4.7-1.5 1.5-4.7Z"/><path d="M18 13.5 18.9 16.1l2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z"/></svg>
+              <span data-i18n="ai_kicker">Chrome Built-in AI</span>
+            </div>
+            <h2>
+              <span data-i18n="ai_h1">Ask your notes.</span>
+              <span class="muted" data-i18n="ai_h2">Zero cloud. Zero keys.</span>
+            </h2>
+            <p class="ai-desc" data-i18n="ai_p">
+              Powered directly by Chrome's built-in Gemini Nano model. Summarize notes, proofread drafts, convert text into checklists, or chat across your workspace completely locally.
+            </p>
+            <ul class="ai-checks">
+              <li>
+                <span class="ai-check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="ai_li_1">100% free inside supported desktop Chrome</span>
+              </li>
+              <li>
+                <span class="ai-check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="ai_li_2">Your notes never leave your computer</span>
+              </li>
+              <li>
+                <span class="ai-check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span data-i18n="ai_li_3">Clickable source pills jump right to the note</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ai-demo-box" data-ai-demo>
+            <div class="ai-prompt-tabs" role="tablist" aria-label="Sample AI prompts">
+              <button type="button" class="ai-prompt-tab active" role="tab" aria-selected="true" data-ai-tab="1" data-i18n="ai_tab_1">Open tasks</button>
+              <button type="button" class="ai-prompt-tab" role="tab" aria-selected="false" data-ai-tab="2" data-i18n="ai_tab_2">Summarize note</button>
+              <button type="button" class="ai-prompt-tab" role="tab" aria-selected="false" data-ai-tab="3" data-i18n="ai_tab_3">Recent links</button>
+            </div>
+
+            <div class="ai-bubble-u" data-ai-q>List my open checklist tasks</div>
+
+            <div class="ai-bubble-a">
+              <div data-ai-a style="white-space:pre-line;">You have 1 open task left in your launch checklist:
+• Publish Noty v3.0.0 to Chrome Web Store</div>
+              <div class="ai-source-row">
+                <span class="ai-source-pill"><span class="dot dot-amber"></span><span data-ai-s>Product Launch Checklist</span></span>
+              </div>
+            </div>
+
+            <div class="ai-input-mock" aria-hidden="true">
+              <span data-i18n="ai_input_placeholder">Ask your notes...</span>
+              <span class="ai-send-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Language Headline & Compact 3x2 Feature Grid -->
+    <section class="section" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-h">
+            <span data-i18n="grid_h_pre">Built for focus, in </span><span class="inline-badge">6</span><span class="muted" data-i18n="grid_h_post"> languages.</span>
+          </h2>
+          <p class="section-p" data-i18n="grid_p">
+            English, Español, Bahasa Indonesia, Français, Português &amp; العربية (full RTL).
+          </p>
+        </div>
+
+        <div class="grid-6">
+          <div class="feat-item">
+            <div class="feat-ico fi-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="16" x="3" y="4" rx="3"/><path d="M15 4v16"/></svg>
+            </div>
+            <h3 data-i18n="feat_1_h">Side Panel &amp; Popup</h3>
+            <p data-i18n="feat_1_p">Keep notes open while browsing, or toggle Classic Popup whenever you prefer.</p>
+          </div>
+
+          <div class="feat-item">
+            <div class="feat-ico fi-ink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.7 7 9 4-1.3 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 data-i18n="feat_2_h">Zero Sign-Up &amp; Private</h3>
+            <p data-i18n="feat_2_p">No accounts, no trackers, no third-party servers. Everything stays in Chrome.</p>
+          </div>
+
+          <div class="feat-item">
+            <div class="feat-ico fi-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 5.2-2.7"/><path d="M12 20h.01"/></svg>
+            </div>
+            <h3 data-i18n="feat_3_h">100% Offline Ready</h3>
+            <p data-i18n="feat_3_p">Fonts, icons, notes, and checklists load instantly even without internet.</p>
+          </div>
+
+          <div class="feat-item">
+            <div class="feat-ico fi-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            </div>
+            <h3 data-i18n="feat_4_h">JSON &amp; Markdown Export</h3>
+            <p data-i18n="feat_4_p">Your notes are never locked in. Download clean .md or full JSON backups anytime.</p>
+          </div>
+
+          <div class="feat-item">
+            <div class="feat-ico fi-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M5 20h14"/></svg>
+            </div>
+            <h3 data-i18n="feat_5_h">Import Chrome Bookmarks</h3>
+            <p data-i18n="feat_5_p">Bring your existing HTML bookmarks file in and auto-sort them into folders.</p>
+          </div>
+
+          <div class="feat-item">
+            <div class="feat-ico fi-rose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.9 4.9 1.4 1.4"/><path d="m17.7 17.7 1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+            </div>
+            <h3 data-i18n="feat_6_h">Clean Light &amp; Matte Dark</h3>
+            <p data-i18n="feat_6_p">Crisp white light mode and true neutral charcoal dark mode with zero flash.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section" id="faq" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-h">
+            <span data-i18n="faq_h1">Questions, </span><span class="muted" data-i18n="faq_h2">answered.</span>
+          </h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open" data-faq-item>
+            <button type="button" class="faq-q" data-faq-btn aria-expanded="true">
+              <span data-i18n="faq_1_q">Is Noty completely free?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">
+                <p data-i18n="faq_1_a">Yes. Noty is 100% free with no subscriptions, no paywalls, and no account sign-up required.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-item>
+            <button type="button" class="faq-q" data-faq-btn aria-expanded="false">
+              <span data-i18n="faq_2_q">Where are my notes and links stored?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">
+                <p data-i18n="faq_2_a">All notes, saved links, custom folders, and settings stay locally in Chrome on your device via chrome.storage.local. You can export everything as JSON or Markdown anytime.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-item>
+            <button type="button" class="faq-q" data-faq-btn aria-expanded="false">
+              <span data-i18n="faq_3_q">How does Chrome's built-in On-Device AI work?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">
+                <p data-i18n="faq_3_a">Noty connects directly to Chrome's native local LanguageModel (Gemini Nano) when available on desktop Chrome. Your notes are processed locally on your machine with no API keys and zero cloud requests.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq-item>
+            <button type="button" class="faq-q" data-faq-btn aria-expanded="false">
+              <span data-i18n="faq_4_q">Can I switch back to the classic Popup window?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">
+                <p data-i18n="faq_4_a">Yes. Open Settings inside Noty and toggle between Side Panel and Classic Popup in a single click.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" style="padding-top:24px;padding-bottom:16px;" data-reveal>
+      <div class="container">
+        <div class="final-cta">
+          <h2 data-i18n="cta_h">Your browser, finally organized.</h2>
+          <p data-i18n="cta_p">Free forever. No sign-up required. Ready in 2 seconds.</p>
+          <div class="hero-cta" style="margin-top:0;">
+            <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/noty/nfcdjfamfalgjknlgidnknmaagpcgphk" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M12 8.4h8.2"/><path d="M8.9 13.8 4.8 6.8"/><path d="M15.1 13.8 11 20.8"/></svg>
+              <span data-i18n="hero_cta_primary">Add to Chrome · Free</span>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="privacy.html" data-site-link="privacy.html" data-i18n="cta_privacy">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.svg" alt="Noty" width="22" height="22">
+        <span>Noty</span>
+        <span class="footer-ver">v3.0</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="privacy.html" data-site-link="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="changelog.html" data-site-link="changelog.html" data-i18n="nav_changelog">Changelog</a>
+        <a href="support.html" data-site-link="support.html" data-i18n="nav_support">Support</a>
+        <a href="https://github.com/odqin/Noty" target="_blank" rel="noopener noreferrer" data-i18n="footer_github">GitHub</a>
+        <a href="mailto:rynbadreddine18@gmail.com">rynbadreddine18@gmail.com</a>
+      </nav>
+
+      <div class="footer-copy" data-i18n="footer_rights">© 2026 Noty</div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
 </body>
 </html>
